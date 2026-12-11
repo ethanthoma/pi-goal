@@ -1,5 +1,9 @@
 # pi-goal
 
+[![npm version](https://img.shields.io/npm/v/%40ethanthoma%2Fpi-goal?style=flat-square&labelColor=0f111a&color=277dff)](https://www.npmjs.com/package/@ethanthoma/pi-goal)
+[![npm downloads](https://img.shields.io/npm/dm/%40ethanthoma%2Fpi-goal?style=flat-square&labelColor=0f111a&color=00ae6b)](https://www.npmjs.com/package/@ethanthoma/pi-goal)
+[![license](https://img.shields.io/npm/l/%40ethanthoma%2Fpi-goal?style=flat-square&labelColor=0f111a&color=875afb)](./LICENSE-MIT)
+
 Give Pi a goal and let it keep working across turns. It stops when it reports
 completion, needs your input, stops making progress, or reaches a limit.
 
