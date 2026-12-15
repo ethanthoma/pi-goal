@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.3.0 - 2026-12-14
 
 - Gate completion on a fresh-context, read-only workspace review against the full
   objective. Missing requirements return to the worker; review failures block
